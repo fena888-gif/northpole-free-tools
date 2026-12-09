@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fena888-gif.github.io/northpole-free-tools/sitemap.xml
